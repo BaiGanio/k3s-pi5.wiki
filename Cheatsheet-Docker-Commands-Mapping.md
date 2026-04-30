@@ -1,5 +1,3 @@
-## Съответствие на команди в Docker: DOB Модул 2
-
 | **1.12** | **1.13+** | **Purpose** |
 | --- | --- | --- |
 | **attach** | **container attach** | Attach to a running container |
